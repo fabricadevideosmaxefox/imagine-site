@@ -1,0 +1,7 @@
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+.vercel
+# fotos que não estão no site
+img/familia-arco.webp
+img/salao-mesas.webp
