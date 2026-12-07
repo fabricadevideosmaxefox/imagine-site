@@ -589,3 +589,33 @@ textarea.input { height: 110px; padding: 12px 14px; resize: vertical; }
 /* alvos de toque confortáveis no celular */
 .depo .pausa { padding: 12px 16px; min-height: 44px; }
 @media (max-width: 760px) { .dia { min-height: 42px; } }
+
+/* ---------- Blocos em tons suaves (antes eram quase pretos) ---------- */
+:root { --noite: #f3eafc; --noite-raised: #ffffff; --noite-ink: #1d1326; --noite-muted: #5f5470; }
+.historia { background: radial-gradient(50% 60% at 95% 10%, rgba(239,29,103,.10), transparent 70%), radial-gradient(45% 55% at 0% 100%, rgba(43,227,248,.14), transparent 70%), linear-gradient(180deg, #f3eafc, #fdf3f8); }
+.historia .eyebrow { color: var(--rosa); }
+.historia__foto .arco { box-shadow: var(--shadow-card); }
+.valores .selo { border-color: var(--line); box-shadow: 0 4px 12px -6px rgba(91,45,142,.3); }
+.card--icone .card__img { background: linear-gradient(160deg, #f3eafc, #fde9f1); }
+.evento { background: #f3eafc; border: 1px solid var(--line); }
+.evento--convite { background: var(--roxo); color: #fff; border: 0; }
+.evento--convite p { color: rgba(255,255,255,.8); }
+.rodape { background: radial-gradient(50% 60% at 10% 0%, rgba(244,230,23,.22), transparent 70%), radial-gradient(45% 55% at 100% 100%, rgba(239,29,103,.12), transparent 70%), linear-gradient(180deg, #f6efff, #fde9f1); }
+.rodape__links a:hover { color: var(--rosa); }
+
+/* ---------- Celular: nada vaza para os lados ---------- */
+html, body { overflow-x: clip; }
+.pacotes__grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 901px) { .pacotes__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pacote .btn { white-space: normal; height: auto; min-height: 54px; padding: 12px 20px; text-align: center; line-height: 1.2; }
+@media (max-width: 520px) {
+  .pacote { padding: 28px 20px; }
+  .pacote h3 { font-size: 25px; }
+  /* botões da primeira dobra: largura total e bem destacados */
+  .hero__ctas { flex-direction: column; gap: 12px; }
+  .hero__ctas .btn { width: 100%; height: 56px; font-size: 17px; }
+  .hero .btn--contorno { background: #fff; border-color: var(--roxo); color: var(--roxo); box-shadow: 0 6px 0 0 rgba(91,45,142,.25); }
+}
+.evento--convite { background: linear-gradient(135deg, #fde9f1, #efe6fb); color: var(--ink); border: 2px solid var(--roxo); }
+.evento--convite p { color: var(--ink-muted); }
+@media (max-width: 520px) { .pacote .btn { font-size: 15px; gap: 8px; } }

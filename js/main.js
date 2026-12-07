@@ -86,6 +86,8 @@
   if (hero && !reduz) {
     const conteudo = $('.wrap', hero);
     addEventListener('scroll', () => {
+      // no celular a primeira dobra é longa: nada de esmaecer os botões
+      if (innerWidth <= 900) { conteudo.style.transform = ''; conteudo.style.opacity = ''; return; }
       const y = Math.min(scrollY, innerHeight);
       conteudo.style.transform = `translateY(${y * .12}px)`;
       conteudo.style.opacity = 1 - y / (innerHeight * 1.3);
