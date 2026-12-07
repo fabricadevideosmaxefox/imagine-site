@@ -580,3 +580,12 @@ textarea.input { height: 110px; padding: 12px 14px; resize: vertical; }
   .jeito__txt.rv > * { opacity: 1 !important; transform: none !important; }
 }
 .rodape__credito a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* arco-íris abraçando o topo da foto */
+.hero__foto .arco-rainbow { left: -15%; width: 130%; top: -16%; height: auto; z-index: -1; stroke-width: 10; }
+.hero__foto .arco-rainbow path { stroke-dasharray: 700; stroke-dashoffset: 700; }
+.hero__foto .arco { position: relative; z-index: 1; }
+
+/* alvos de toque confortáveis no celular */
+.depo .pausa { padding: 12px 16px; min-height: 44px; }
+@media (max-width: 760px) { .dia { min-height: 42px; } }

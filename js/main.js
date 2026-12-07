@@ -84,12 +84,12 @@
     });
   }
   if (hero && !reduz) {
-    const conteudo = $('.wrap', hero), arco = $('.arco-rainbow', hero);
+    const conteudo = $('.wrap', hero);
     addEventListener('scroll', () => {
       const y = Math.min(scrollY, innerHeight);
       conteudo.style.transform = `translateY(${y * .12}px)`;
       conteudo.style.opacity = 1 - y / (innerHeight * 1.3);
-      if (arco) arco.style.transform = `rotate(${y * .02}deg) translateY(${y * .25}px)`;
+      // o arco-íris agora acompanha a foto, então não gira mais com a rolagem
     }, { passive: true });
   }
 
