@@ -5,3 +5,6 @@ Thumbs.db
 # fotos que não estão no site
 img/familia-arco.webp
 img/salao-mesas.webp
+
+.vercel
+.env*
